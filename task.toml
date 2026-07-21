@@ -1,0 +1,32 @@
+artifacts = ["/app/report.json"]
+
+[task]
+name = "dynamo/log-report"
+description = "Parse a web server access log into a JSON summary report."
+
+[metadata]
+category = "software_engineering"
+subcategory = "data_processing"
+task_objective = ["data_extraction", "scripting"]
+artifact_type = ["json_file"]
+expert_time_estimate_hours = 0.3
+model_tested = "GPT-5.4"
+agent_tested = "Terminus-2"
+difficulty_explanation = "Requires reading a text file, parsing lines, and formatting basic aggregations into JSON."
+solution_explanation = "Iterate through the access log, extract the required fields, aggregate the counts, and use the json module to dump the dictionary."
+verification_explanation = "The verifier checks for the existence of the JSON file and asserts that the aggregated values match the expected counts."
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 120.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+allow_internet = true
+mcp_servers = []

@@ -1,0 +1,32 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.1.1"
+        },
+        "summary": {
+            "tests": 1,
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784648624.7802138,
+            "stop": 1784648624.7976115
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_all_metrics",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00035934000015913625,
+                "start": 1784648624.791031,
+                "stop": 1784648624.797525,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_all_metrics():\n        # 1. Flexibly find the generated report\n        report_path = \"/app/report.json\" if os.path.exists(\"/app/report.json\") else \"report.json\"\n>       assert os.path.exists(report_path), f\"Expected report.json to exist at {report_path}\"\nE       AssertionError: Expected report.json to exist at report.json\nE       assert False\nE        +  where False = <function exists at 0x766437d3ea20>('report.json')\nE        +    where <function exists at 0x766437d3ea20> = <module 'posixpath' (frozen)>.exists\nE        +      where <module 'posixpath' (frozen)> = os.path\n\ntests/test_outputs.py:34: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

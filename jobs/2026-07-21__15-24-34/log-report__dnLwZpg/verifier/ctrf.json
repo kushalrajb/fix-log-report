@@ -1,0 +1,19 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.1.1"
+        },
+        "summary": {
+            "tests": 0,
+            "passed": 0,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784647492.932861,
+            "stop": 1784647492.9398954
+        },
+        "tests": []
+    }
+}

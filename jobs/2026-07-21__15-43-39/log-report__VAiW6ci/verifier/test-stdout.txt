@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.13, pytest-8.1.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 1 item
+
+tests/test_outputs.py F                                                  [100%]
+
+=================================== FAILURES ===================================
+_______________________________ test_all_metrics _______________________________
+
+    def test_all_metrics():
+        # 1. Flexibly find the generated report
+        report_path = "/app/report.json" if os.path.exists("/app/report.json") else "report.json"
+>       assert os.path.exists(report_path), f"Expected report.json to exist at {report_path}"
+E       AssertionError: Expected report.json to exist at report.json
+E       assert False
+E        +  where False = <function exists at 0x766437d3ea20>('report.json')
+E        +    where <function exists at 0x766437d3ea20> = <module 'posixpath' (frozen)>.exists
+E        +      where <module 'posixpath' (frozen)> = os.path
+
+tests/test_outputs.py:34: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_outputs.py::test_all_metrics - AssertionError: Expected rep...
+============================== 1 failed in 0.02s ===============================
